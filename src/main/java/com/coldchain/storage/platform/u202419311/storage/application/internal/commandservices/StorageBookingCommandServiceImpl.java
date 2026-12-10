@@ -1,18 +1,18 @@
 package com.coldchain.storage.platform.u202419311.storage.application.internal.commandservices;
 
+import com.coldchain.storage.platform.u202419311.shared.application.result.Result;
+import com.coldchain.storage.platform.u202419311.storage.domain.model.aggregates.StorageBooking;
+import com.coldchain.storage.platform.u202419311.storage.domain.model.commands.CreateStorageBookingCommand;
+import com.coldchain.storage.platform.u202419311.storage.domain.model.events.StorageBookingCreatedEvent;
+import com.coldchain.storage.platform.u202419311.storage.domain.model.valueobjects.BookingStatus;
+import com.coldchain.storage.platform.u202419311.storage.domain.repositories.ColdRoomRepository;
+import com.coldchain.storage.platform.u202419311.storage.domain.repositories.StorageBookingRepository;
+import com.coldchain.storage.platform.u202419311.storage.domain.services.StorageBookingCommandService;
+import lombok.RequiredArgsConstructor;
+import org.springframework.context.ApplicationEventPublisher;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 import org.springframework.transaction.interceptor.TransactionAspectSupport;
-import org.springframework.context.ApplicationEventPublisher;
-import lombok.RequiredArgsConstructor;
-import com.coldchain.storage.platform.u202419311.storage.domain.model.aggregates.StorageBooking;
-import com.coldchain.storage.platform.u202419311.storage.domain.model.commands.CreateStorageBookingCommand;
-import com.coldchain.storage.platform.u202419311.shared.application.result.Result;
-import com.coldchain.storage.platform.u202419311.storage.domain.services.StorageBookingCommandService;
-import com.coldchain.storage.platform.u202419311.storage.domain.repositories.ColdRoomRepository;
-import com.coldchain.storage.platform.u202419311.storage.domain.repositories.StorageBookingRepository;
-import com.coldchain.storage.platform.u202419311.storage.domain.model.events.StorageBookingCreatedEvent;
-import com.coldchain.storage.platform.u202419311.storage.domain.model.valueobjects.BookingStatus;
 
 /**
  * Coordinates validation, insertion and synchronous capacity assignment.

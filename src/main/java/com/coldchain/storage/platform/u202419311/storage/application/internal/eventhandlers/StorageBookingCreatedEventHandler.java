@@ -1,12 +1,12 @@
 package com.coldchain.storage.platform.u202419311.storage.application.internal.eventhandlers;
 
-import org.springframework.stereotype.Component;
-import org.springframework.context.event.EventListener;
-import org.springframework.transaction.annotation.Transactional;
-import org.springframework.transaction.annotation.Propagation;
-import lombok.RequiredArgsConstructor;
 import com.coldchain.storage.platform.u202419311.storage.domain.model.events.StorageBookingCreatedEvent;
 import com.coldchain.storage.platform.u202419311.storage.domain.repositories.ColdRoomRepository;
+import lombok.RequiredArgsConstructor;
+import org.springframework.context.event.EventListener;
+import org.springframework.stereotype.Component;
+import org.springframework.transaction.annotation.Propagation;
+import org.springframework.transaction.annotation.Transactional;
 
 /**
  * Assigns the reception point once per booking event.

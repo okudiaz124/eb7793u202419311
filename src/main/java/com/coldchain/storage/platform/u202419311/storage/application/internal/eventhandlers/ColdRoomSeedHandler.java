@@ -1,16 +1,17 @@
 package com.coldchain.storage.platform.u202419311.storage.application.internal.eventhandlers;
 
-import java.math.BigDecimal;
-import java.util.List;
+import com.coldchain.storage.platform.u202419311.shared.domain.model.valueobjects.CapacityUnit;
+import com.coldchain.storage.platform.u202419311.shared.domain.model.valueobjects.StorageCapacity;
+import com.coldchain.storage.platform.u202419311.storage.domain.model.aggregates.ColdRoom;
+import com.coldchain.storage.platform.u202419311.storage.domain.repositories.ColdRoomRepository;
+import lombok.RequiredArgsConstructor;
 import org.springframework.boot.context.event.ApplicationReadyEvent;
 import org.springframework.context.event.EventListener;
 import org.springframework.stereotype.Component;
 import org.springframework.transaction.annotation.Transactional;
-import lombok.RequiredArgsConstructor;
-import com.coldchain.storage.platform.u202419311.shared.domain.model.valueobjects.StorageCapacity;
-import com.coldchain.storage.platform.u202419311.shared.domain.model.valueobjects.CapacityUnit;
-import com.coldchain.storage.platform.u202419311.storage.domain.model.aggregates.ColdRoom;
-import com.coldchain.storage.platform.u202419311.storage.domain.repositories.ColdRoomRepository;
+
+import java.math.BigDecimal;
+import java.util.List;
 
 /**
  * Seeds the four reference rooms at startup when storage is empty.
