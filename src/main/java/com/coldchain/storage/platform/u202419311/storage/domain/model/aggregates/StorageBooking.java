@@ -1,9 +1,10 @@
 package com.coldchain.storage.platform.u202419311.storage.domain.model.aggregates;
 
-import java.time.LocalDateTime;
-import java.time.ZoneId;
 import com.coldchain.storage.platform.u202419311.shared.domain.model.valueobjects.StorageCapacity;
 import com.coldchain.storage.platform.u202419311.storage.domain.model.valueobjects.BookingStatus;
+
+import java.time.LocalDateTime;
+import java.time.ZoneId;
 
 /**
  * Storage booking with a customer, room and requested capacity.

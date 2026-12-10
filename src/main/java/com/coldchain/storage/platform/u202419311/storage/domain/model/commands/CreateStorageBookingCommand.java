@@ -1,7 +1,8 @@
 package com.coldchain.storage.platform.u202419311.storage.domain.model.commands;
 
-import java.time.LocalDateTime;
 import com.coldchain.storage.platform.u202419311.shared.domain.model.valueobjects.StorageCapacity;
+
+import java.time.LocalDateTime;
 
 /**
  * Carries the data for a new booking.

@@ -1,8 +1,9 @@
 package com.coldchain.storage.platform.u202419311.storage.domain.repositories;
 
+import com.coldchain.storage.platform.u202419311.storage.domain.model.aggregates.ColdRoom;
+
 import java.util.List;
 import java.util.Optional;
-import com.coldchain.storage.platform.u202419311.storage.domain.model.aggregates.ColdRoom;
 
 /**
  * Persistence port for cold rooms.
