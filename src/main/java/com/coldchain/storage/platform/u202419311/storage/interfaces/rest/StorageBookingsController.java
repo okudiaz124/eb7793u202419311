@@ -1,19 +1,24 @@
 package com.coldchain.storage.platform.u202419311.storage.interfaces.rest;
 
-import org.springframework.web.bind.annotation.*;
-import lombok.RequiredArgsConstructor;
-import io.swagger.v3.oas.annotations.Operation;
-import io.swagger.v3.oas.annotations.responses.ApiResponse;
-import java.util.Locale;
-import org.springframework.http.ResponseEntity;
-import io.swagger.v3.oas.annotations.media.Content;
-import io.swagger.v3.oas.annotations.media.Schema;
-import com.coldchain.storage.platform.u202419311.storage.domain.services.StorageBookingCommandService;
-import com.coldchain.storage.platform.u202419311.storage.interfaces.rest.resources.*;
-import com.coldchain.storage.platform.u202419311.storage.domain.model.aggregates.StorageBooking;
-import com.coldchain.storage.platform.u202419311.storage.interfaces.rest.transform.StorageResourceAssembler;
 import com.coldchain.storage.platform.u202419311.shared.application.result.Result;
 import com.coldchain.storage.platform.u202419311.shared.interfaces.rest.StorageErrorResponses;
+import com.coldchain.storage.platform.u202419311.storage.domain.model.aggregates.StorageBooking;
+import com.coldchain.storage.platform.u202419311.storage.domain.services.StorageBookingCommandService;
+import com.coldchain.storage.platform.u202419311.storage.interfaces.rest.resources.CreateStorageBookingResource;
+import com.coldchain.storage.platform.u202419311.storage.interfaces.rest.resources.StorageBookingResource;
+import com.coldchain.storage.platform.u202419311.storage.interfaces.rest.transform.StorageResourceAssembler;
+import io.swagger.v3.oas.annotations.Operation;
+import io.swagger.v3.oas.annotations.media.Content;
+import io.swagger.v3.oas.annotations.media.Schema;
+import io.swagger.v3.oas.annotations.responses.ApiResponse;
+import lombok.RequiredArgsConstructor;
+import org.springframework.http.ResponseEntity;
+import org.springframework.web.bind.annotation.PostMapping;
+import org.springframework.web.bind.annotation.RequestBody;
+import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.bind.annotation.RestController;
+
+import java.util.Locale;
 
 /**
  * Exposes storage booking creation.
