@@ -1,7 +1,7 @@
 package com.coldchain.storage.platform.u202419311.storage.infrastructure.persistence.jpa.repositories;
 
-import org.springframework.data.jpa.repository.JpaRepository;
 import com.coldchain.storage.platform.u202419311.storage.infrastructure.persistence.jpa.entities.ColdRoomEntity;
+import org.springframework.data.jpa.repository.JpaRepository;
 
 /**
  * Spring Data access to ColdRoom records.

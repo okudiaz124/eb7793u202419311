@@ -1,10 +1,10 @@
 package com.coldchain.storage.platform.u202419311.storage.infrastructure.persistence.jpa.entities;
 
+import com.coldchain.storage.platform.u202419311.shared.domain.model.valueobjects.CapacityUnit;
+import com.coldchain.storage.platform.u202419311.shared.infrastructure.persistence.jpa.entities.AuditableAbstractPersistenceEntity;
 import jakarta.persistence.*;
 import lombok.Getter;
 import lombok.Setter;
-import com.coldchain.storage.platform.u202419311.shared.infrastructure.persistence.jpa.entities.AuditableAbstractPersistenceEntity;
-import com.coldchain.storage.platform.u202419311.shared.domain.model.valueobjects.CapacityUnit;
 
 /**
  * ColdRoom persistence state and audit metadata.

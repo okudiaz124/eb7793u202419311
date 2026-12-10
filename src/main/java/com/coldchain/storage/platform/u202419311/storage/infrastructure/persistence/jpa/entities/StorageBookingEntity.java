@@ -1,12 +1,13 @@
 package com.coldchain.storage.platform.u202419311.storage.infrastructure.persistence.jpa.entities;
 
+import com.coldchain.storage.platform.u202419311.shared.domain.model.valueobjects.CapacityUnit;
+import com.coldchain.storage.platform.u202419311.shared.infrastructure.persistence.jpa.entities.AuditableAbstractPersistenceEntity;
+import com.coldchain.storage.platform.u202419311.storage.domain.model.valueobjects.BookingStatus;
 import jakarta.persistence.*;
 import lombok.Getter;
 import lombok.Setter;
-import com.coldchain.storage.platform.u202419311.shared.infrastructure.persistence.jpa.entities.AuditableAbstractPersistenceEntity;
-import com.coldchain.storage.platform.u202419311.shared.domain.model.valueobjects.CapacityUnit;
+
 import java.time.LocalDateTime;
-import com.coldchain.storage.platform.u202419311.storage.domain.model.valueobjects.BookingStatus;
 
 /**
  * StorageBooking persistence state and audit metadata.

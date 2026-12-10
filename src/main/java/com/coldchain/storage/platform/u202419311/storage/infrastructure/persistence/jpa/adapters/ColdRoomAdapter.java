@@ -1,14 +1,15 @@
 package com.coldchain.storage.platform.u202419311.storage.infrastructure.persistence.jpa.adapters;
 
-import java.util.List;
-import java.util.Optional;
-import org.springframework.stereotype.Repository;
-import lombok.RequiredArgsConstructor;
 import com.coldchain.storage.platform.u202419311.shared.domain.model.valueobjects.StorageCapacity;
 import com.coldchain.storage.platform.u202419311.storage.domain.model.aggregates.ColdRoom;
 import com.coldchain.storage.platform.u202419311.storage.domain.repositories.ColdRoomRepository;
 import com.coldchain.storage.platform.u202419311.storage.infrastructure.persistence.jpa.entities.ColdRoomEntity;
 import com.coldchain.storage.platform.u202419311.storage.infrastructure.persistence.jpa.repositories.ColdRoomJpaRepository;
+import lombok.RequiredArgsConstructor;
+import org.springframework.stereotype.Repository;
+
+import java.util.List;
+import java.util.Optional;
 
 /**
  * Maps cold rooms to managed, versioned persistence entities.

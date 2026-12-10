@@ -1,11 +1,11 @@
 package com.coldchain.storage.platform.u202419311.storage.infrastructure.persistence.jpa.adapters;
 
-import org.springframework.stereotype.Repository;
-import lombok.RequiredArgsConstructor;
 import com.coldchain.storage.platform.u202419311.storage.domain.model.aggregates.StorageBooking;
 import com.coldchain.storage.platform.u202419311.storage.domain.repositories.StorageBookingRepository;
 import com.coldchain.storage.platform.u202419311.storage.infrastructure.persistence.jpa.entities.StorageBookingEntity;
 import com.coldchain.storage.platform.u202419311.storage.infrastructure.persistence.jpa.repositories.StorageBookingJpaRepository;
+import lombok.RequiredArgsConstructor;
+import org.springframework.stereotype.Repository;
 
 /**
  * Persists the pending booking and returns its generated ID.
